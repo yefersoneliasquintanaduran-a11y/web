@@ -1,0 +1,22 @@
+.menu a  {   
+    background-color: beige;
+    font-family: 'Times New Roman', Times, serif;
+}
+.menu a{
+text-decoration: none;
+color: darkolivegreen;
+display: block;
+padding: 10px;
+margin: 5px;
+}
+.menu ul {
+list-style: none ;
+
+}
+.menu li{
+position: relative;
+
+}
+.menu ul li a:hover{
+    background-color: lightblue;
+}
